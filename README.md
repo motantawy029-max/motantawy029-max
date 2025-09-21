@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hi, I'm Mohamed Tantawy
+**AI Agents & Automation enthusiast | Python | APIs**
 
-<!--
-**motantawy029-max/motantawy029-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning and building automation projects (n8n, LangChain, OpenAI).  
+Currently working on small practical projects: weather API demo, automation workflows, and agent prototypes.
 
-Here are some ideas to get you started:
+- 🔭 Building: AI automation tools
+- 🌱 Learning: LangChain, vector DBs, n8n
+- 📝 Portfolio: code samples & demo scripts
+- 📫 Contact: [LinkedIn](YOUR_LINK) | email@example.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **weather-api-demo** — simple OpenWeather Python script that fetches current weather & 5-day forecast (CSV export).
+- _More projects coming soon — follow my journey!_
